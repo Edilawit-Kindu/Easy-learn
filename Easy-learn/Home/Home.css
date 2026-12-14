@@ -1,64 +1,83 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-body{
+
+body {
     background-color: #FFF9F5;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    font-family: Arial, sans-serif;
 }
+
 main {
     flex: 1;
 }
-.nav-bar{
+
+/* Navigation */
+
+.nav-bar {
     background-color: #B7410E;
-    display:flex;
+    display: flex;
     justify-content: space-between;
-    align-items:center;
-    padding:15px 40px;
+    align-items: center;
+    padding: 15px 40px;
+    position: relative;
+    width: 100%;
 }
+
 .logo {
     color: white;
     font-size: 25px;
     font-weight: bold;
-    
 }
+
 .nav-links {
     list-style: none;
     display: flex;
     gap: 50px;
     justify-content: center;
     position: absolute;
-    left:50%;
+    left: 50%;
     transform: translateX(-50%);
 }
+
 .nav-links a {
     text-decoration: none;
     color: white;
     font-size: 17px;
 }
-.hero{
-    height:500px;
-    display:flex;
+
+/* Hero section */
+
+.hero {
+    min-height: 500px;
+    display: flex;
     justify-content: center;
     align-items: center;
+    padding: 40px 20px;
 }
+
 .hero-content {
     text-align: center;
+    width: 100%;
+    max-width: 650px;
 }
 
 .hero-content h1 {
     font-size: 45px;
     margin-bottom: 15px;
 }
+
 .hero p {
     font-size: 18px;
     color: #655B54;
     max-width: 550px;
     line-height: 1.6;
-    margin-bottom: 25px;
+    margin: 0 auto 25px;
 }
 
 .start-btn {
@@ -67,11 +86,64 @@ main {
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 5px;
+    display: inline-block;
 }
+
+.start-btn:hover {
+    background-color: #8F300A;
+}
+
+/* Footer */
+
 footer {
     background-color: #B7410E;
     color: white;
     text-align: center;
     padding: 20px;
     margin-top: 0;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+    .nav-bar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        position: static;
+        transform: none;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 35px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    footer {
+        padding: 15px;
+        font-size: 14px;
+    }
 }
