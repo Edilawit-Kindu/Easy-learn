@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tutorial Videos</title>
+
+    <link rel="stylesheet" href="Videos.css">
+    <script src="Videos.js" defer></script>
+</head>
+
+<body>
+            <header>
+                <nav class="nav-bar">
+                    <p class="logo">Easy-learn</p>
+            <ul class="nav-links">
+                <li><a href="../Home/Home.html">Home</a></li>
+                <li><a href="../Books/Books.html">Books</a></li>
+                <li><a href="../Videos/Videos.html">Videos</a></li>
+                <li><a href="../Quiz/Quiz.html">Quiz</a></li>
+                 <li><a href="../Dashboard/Dashboard.html">Dashboard</a></li>
+            </ul>
+                </nav>
+            </header>
+
+    <main class="page-container">
+        <section class="page-heading">
+            <h1>Tutorial Videos</h1>
+        </section>
+
+        <section class="filter-section">
+
+            <div class="filter-group">
+                <label for="gradeFilter">Select Grade</label>
+
+                <select id="gradeFilter">
+                    <option value="all">All Grades</option>
+                    <option value="9">Grade 9</option>
+                    <option value="10">Grade 10</option>
+                    <option value="11">Grade 11</option>
+                    <option value="12">Grade 12</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="subjectFilter">Select Subject</label>
+
+                <select id="subjectFilter">
+                    <option value="all">All Subjects</option>
+                </select>
+            </div>
+
+        </section>
+
+        <section class="video-section">
+
+            <div class="results-heading">
+                <h2>Available Tutorials</h2>
+                <p id="videoCount">40 tutorials</p>
+            </div>
+
+            <div id="videoContainer" class="video-container">
+                <!-- JavaScript displays the videos here -->
+            </div>
+
+            <p id="noResults" class="no-results" hidden>
+                No tutorials found. Try another grade or subject.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Easy-learn. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

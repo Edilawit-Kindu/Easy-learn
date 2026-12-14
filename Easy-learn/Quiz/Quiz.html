@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz</title>
+
+    <link rel="stylesheet" href="Quiz.css">
+   <script type="module" src="Quiz.js"></script>
+</head>
+
+<body>
+
+            <header>
+                <nav class="nav-bar">
+                    <p class="logo">Easy-learn</p>
+            <ul class="nav-links">
+                <li><a href="../Home/Home.html">Home</a></li>
+                <li><a href="../Books/Books.html">Books</a></li>
+                <li><a href="../Videos/Videos.html">Videos</a></li>
+                <li><a href="../Quiz/Quiz.html">Quiz</a></li>
+                 <li><a href="../Dashboard/Dashboard.html">Dashboard</a></li>
+            </ul>
+                </nav>
+            </header>
+
+    <main class="container">
+
+
+
+        <section id="selectionPage" class="quiz-box">
+
+            <h1>Quiz</h1>
+
+            <label for="gradeSelect">Choose Grade</label>
+
+            <select id="gradeSelect">
+                <option value="">Select Grade</option>
+                <option value="9">Grade 9</option>
+                <option value="10">Grade 10</option>
+                <option value="11">Grade 11</option>
+                <option value="12">Grade 12</option>
+            </select>
+
+            <label for="subjectSelect">Choose Subject</label>
+
+            <select id="subjectSelect">
+                <option value="">Select Subject</option>
+            </select>
+
+            <p class="timer-info">
+                Time allowed: 20 minutes
+            </p>
+
+            <button id="startBtn" class="main-btn" disabled>
+                Start Quiz
+            </button>
+
+            <p id="loadingMessage" class="message">
+                Loading questions...
+            </p>
+
+        </section>
+
+
+        <section id="quizPage" class="quiz-box" hidden>
+
+            <div class="quiz-top">
+
+                <p id="questionNumber">Question 1 of 10</p>
+
+                <div id="timer" class="timer">
+                    20:00
+                </div>
+
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+
+            <h2 id="questionText"></h2>
+
+            <div id="optionsContainer"></div>
+
+            <p id="feedback"></p>
+
+            <button id="nextBtn" class="main-btn" disabled>
+                Next Question
+            </button>
+
+        </section>
+
+
+        <!-- RESULT PAGE -->
+
+        <section id="resultPage" class="quiz-box" hidden>
+
+            <h1>Quiz Completed!</h1>
+
+
+            <div class="score-circle">
+                <span id="score">0/10</span>
+            </div>
+
+            <h2 id="percentage">0%</h2>
+
+            <div class="result-details">
+
+                <p>Correct answers:
+                    <strong id="correctCount">0</strong>
+                </p>
+
+                <p>Incorrect answers:
+                    <strong id="incorrectCount">0</strong>
+                </p>
+
+                <p>Unanswered:
+                    <strong id="unansweredCount">0</strong>
+                </p>
+
+            </div>
+
+            <button id="retakeBtn" class="main-btn">
+                Retake Quiz
+            </button>
+
+            <button id="homeBtn" class="secondary-btn">
+                Choose Another Quiz
+            </button>
+
+        </section>
+
+    </main>
+</body>
+</html>

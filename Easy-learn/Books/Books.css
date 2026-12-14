@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body {
+    background-color: #FFF9F5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main{
+    flex:1;
+}
+.nav-bar {
+    background-color: #B7410E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    
+}
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+
+
+.library {
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.library h1 {
+    color: #B7410E;
+    margin-bottom: 10px;
+}
+
+.library > p {
+    color: #655B54;
+    margin-bottom: 35px;
+}
+
+.grade-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.grade-box {
+    background-color: white;
+    padding: 45px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #29221E;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.grade-box:hover {
+    transform: translateY(-5px);
+    background-color: #F4E2D7;
+}
+
+.grade-box h2 {
+    color: #B7410E;
+    margin-bottom: 10px;
+}
+
+.grade-box p {
+    color: #655B54;
+}
+
+@media (max-width: 500px) {
+    .grade-container {
+        grid-template-columns: 1fr;
+    }
+}
+footer {
+    background-color: #B7410E;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}

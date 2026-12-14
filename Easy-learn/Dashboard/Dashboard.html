@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="Dashboard.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="nav-bar">
+            <p class="logo">Easy-learn</p>
+
+            <ul class="nav-links">
+                <li><a href="../Home/Home.html">Home</a></li>
+                <li><a href="../Books/Books.html">Books</a></li>
+                <li><a href="../Videos/Videos.html">Videos</a></li>
+                <li><a href="../Quiz/Quiz.html">Quiz</a></li>
+                <li><a href="Dashboard.html" class="active">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome">
+            <h1>My Dashboard</h1>
+        </section>
+
+        <!-- Google Sign-in -->
+        <section class="account-section">
+            <div>
+                <h2>My Account</h2>
+                <p id="account-status">You are not signed in.</p>
+            </div>
+
+            <button id="google-signin" type="button">
+                Sign in with Google
+            </button>
+        </section>
+
+        <!-- Learning Streak -->
+        <section class="streak-section">
+            <h2>Learning Streak</h2>
+
+            <div class="streak-card">
+                <p class="streak-number">
+                    <span id="streak-count">0</span>
+                    <span class="days">days</span>
+                </p>
+
+                <p>Keep completing quizzes to build your streak!</p>
+            </div>
+        </section>
+
+        <!-- Previous Quiz Scores -->
+        <section class="scores-section">
+            <h2>Previous Quiz Scores</h2>
+
+            <div class="scores-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Quiz</th>
+                            <th>Score</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="scores-list">
+                        <!-- JavaScript displays quiz scores here -->
+                    </tbody>
+                </table>
+
+                <p id="empty-message" class="empty-message">
+                    No quiz scores available yet.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Easy-learn. All rights reserved.</p>
+    </footer>
+<script type="module" src="Dashboard.js"></script>
+
+</body>
+</html>
+
+
+

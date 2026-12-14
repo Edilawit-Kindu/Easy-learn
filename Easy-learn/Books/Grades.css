@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background-color: #FFF9F5;
+}
+.back-btn {
+    display: inline-block;
+    margin: 25px 40px;
+    padding: 8px 16px;
+    background-color: #B7410E;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background-color: #8F300A;
+}
+.book-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px 40px;
+}
+
+.book-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    min-height: 150px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.book-card img {
+    width: 90px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.book-info h2 {
+    margin-bottom: 8px;
+}
+
+.book-info p {
+    color: #655B54;
+    margin-bottom: 12px;
+}
+
+.book-info span {
+    color: #B7410E;
+    font-weight: bold;
+}

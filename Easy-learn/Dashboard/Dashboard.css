@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF9F5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navigation */
+
+.nav-bar {
+    background-color: #B7410E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+.dashboard-container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #655B54;
+    font-size: 17px;
+}
+
+/* Account section */
+
+.account-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.account-section h2 {
+    margin-bottom: 8px;
+}
+
+.account-section p {
+    color: #655B54;
+}
+
+#google-signin {
+    background-color: #B7410E;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#google-signin:hover {
+    background-color: #8F300A;
+}
+
+/* Streak */
+
+.streak-section,
+.scores-section {
+    margin-bottom: 30px;
+}
+
+.streak-section h2,
+.scores-section h2 {
+    margin-bottom: 15px;
+}
+
+.streak-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.streak-number {
+    color: #B7410E;
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.days {
+    font-size: 20px;
+}
+
+.streak-card p:last-child {
+    color: #655B54;
+}
+
+/* Quiz scores */
+
+.scores-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    color: #B7410E;
+}
+
+.empty-message {
+    color: #655B54;
+    text-align: center;
+    padding: 20px;
+    display: none;
+}
+
+/* Footer */
+
+footer {
+    background-color: #B7410E;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+    .nav-bar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        position: static;
+        transform: none;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .dashboard-container {
+        width: 92%;
+    }
+
+    .account-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .welcome h1 {
+        font-size: 27px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+}
+
+
+
