@@ -1,17 +1,22 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
 body {
     background-color: #FFF9F5;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
-main{
-    flex:1;
+
+main {
+    flex: 1;
 }
+
+
+
 .nav-bar {
     background-color: #B7410E;
     display: flex;
@@ -24,22 +29,24 @@ main{
     list-style: none;
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 35px;
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
 }
+
 .logo {
     color: white;
     font-size: 25px;
     font-weight: bold;
-    
 }
+
 .nav-links a {
     text-decoration: none;
     color: white;
-    font-size: 17px;
+    font-size: 16px;
 }
+
 
 
 .library {
@@ -89,15 +96,44 @@ main{
     color: #655B54;
 }
 
-@media (max-width: 500px) {
-    .grade-container {
-        grid-template-columns: 1fr;
-    }
-}
+
+
 footer {
     background-color: #B7410E;
     color: white;
     text-align: center;
     padding: 20px;
     margin-top: 50px;
+}
+
+
+
+@media (max-width: 700px) {
+
+    .nav-bar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        position: static;
+        transform: none;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .library {
+        padding: 35px 15px;
+    }
+
+    .grade-container {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .grade-box {
+        padding: 35px 20px;
+    }
 }
