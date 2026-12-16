@@ -1,33 +1,38 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
 body {
     background-color: #FFF9F5;
 }
-.nav-bar{
+
+.nav-bar {
     background-color: #B7410E;
-    display:flex;
+    display: flex;
     justify-content: space-between;
-    align-items:center;
-    padding:15px 40px;
+    align-items: center;
+    padding: 15px 40px;
+    position: relative;
 }
+
 .logo {
     color: white;
     font-size: 25px;
     font-weight: bold;
-    
 }
+
 .nav-links {
     list-style: none;
     display: flex;
     gap: 50px;
     justify-content: center;
     position: absolute;
-    left:50%;
+    left: 50%;
     transform: translateX(-50%);
 }
+
 .nav-links a {
     text-decoration: none;
     color: white;
@@ -35,13 +40,14 @@ body {
 }
 
 
-
 .container {
     max-width: 850px;
+    width: 100%;
     margin: auto;
     padding: 25px 20px;
 }
-/* QUIZ BOX */
+
+
 
 .quiz-box {
     background-color: white;
@@ -56,7 +62,7 @@ body {
     margin-bottom: 12px;
 }
 
-/* SELECTION */
+
 
 label {
     display: block;
@@ -80,7 +86,7 @@ select {
     font-weight: bold;
 }
 
-/* BUTTONS */
+
 
 .main-btn,
 .secondary-btn {
@@ -118,7 +124,7 @@ select {
     color: #777;
 }
 
-/* QUIZ */
+
 
 .quiz-top {
     display: flex;
@@ -171,7 +177,7 @@ select {
     border-color: #B7410E;
 }
 
-/* CORRECT AND INCORRECT ANSWERS */
+
 
 .option-btn.correct {
     background-color: #DCFCE7;
@@ -198,7 +204,7 @@ select {
     color: #DC2626;
 }
 
-/* RESULTS */
+
 
 .score-circle {
     width: 140px;
@@ -224,7 +230,10 @@ select {
     line-height: 2;
     text-align: center;
 }
-@media (max-width: 600px) {
+
+
+
+@media (max-width: 700px) {
 
     .nav-bar {
         flex-direction: column;
@@ -233,16 +242,34 @@ select {
     }
 
     .nav-links {
+        position: static;
+        transform: none;
         gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
+    }
+
+    .container {
+        width: 100%;
+        padding: 20px 12px;
     }
 
     .quiz-box {
         padding: 22px;
     }
 
+    .quiz-top {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
     #questionText {
         font-size: 19px;
+        overflow-wrap: break-word;
+    }
+
+    .option-btn {
+        overflow-wrap: break-word;
     }
 }
+
