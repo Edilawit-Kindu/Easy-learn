@@ -1,6 +1,4 @@
 
-/* GENERAL SETTINGS */
-
 * {
     margin: 0;
     padding: 0;
@@ -12,44 +10,41 @@ body {
     color: #333;
 }
 
-/* NAVIGATION BAR */
-
-.nav-bar{
+.nav-bar {
     background-color: #B7410E;
-    display:flex;
+    display: flex;
     justify-content: space-between;
-    align-items:center;
-    padding:15px 40px;
+    align-items: center;
+    padding: 15px 40px;
 }
+
 .logo {
     color: white;
     font-size: 25px;
     font-weight: bold;
-    
 }
+
 .nav-links {
     list-style: none;
     display: flex;
-    gap: 50px;
+    gap: 35px;
     justify-content: center;
     position: absolute;
-    left:50%;
+    left: 50%;
     transform: translateX(-50%);
 }
+
 .nav-links a {
     text-decoration: none;
     color: white;
-    font-size: 17px;
+    font-size: 16px;
 }
-
-/* PAGE CONTAINER */
 
 .page-container {
     max-width: 1100px;
     margin: auto;
     padding: 20px;
 }
-/* PAGE HEADING */
 
 .page-heading {
     text-align: center;
@@ -65,8 +60,6 @@ body {
 .page-heading p {
     color: #655B54;
 }
-
-/* FILTERS */
 
 .filter-section {
     display: flex;
@@ -98,8 +91,6 @@ body {
     cursor: pointer;
 }
 
-/* VIDEO SECTION */
-
 .results-heading {
     display: flex;
     justify-content: space-between;
@@ -115,8 +106,6 @@ body {
     color: #655B54;
     font-size: 14px;
 }
-
-/* VIDEO CARDS */
 
 .video-container {
     display: flex;
@@ -142,8 +131,6 @@ body {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.13);
 }
 
-/* THUMBNAIL */
-
 .video-thumbnail {
     width: 190px;
     height: 110px;
@@ -151,8 +138,6 @@ body {
     border-radius: 6px;
     flex-shrink: 0;
 }
-
-/* VIDEO INFORMATION */
 
 .video-info {
     flex: 1;
@@ -176,8 +161,6 @@ body {
     margin-bottom: 12px;
 }
 
-/* WATCH BUTTON */
-
 .watch-btn {
     display: inline-block;
     background-color: #B7410E;
@@ -192,8 +175,6 @@ body {
     background-color: #8F300A;
 }
 
-/* NO RESULTS MESSAGE */
-
 .no-results {
     text-align: center;
     padding: 35px;
@@ -201,8 +182,6 @@ body {
     background-color: white;
     border-radius: 8px;
 }
-
-/* FOOTER */
 
 footer {
     background-color: #B7410E;
@@ -212,9 +191,7 @@ footer {
     margin-top: 50px;
 }
 
-/* RESPONSIVE DESIGN */
-
-@media (max-width: 650px) {
+@media (max-width: 700px) {
 
     .nav-bar {
         flex-direction: column;
@@ -223,6 +200,8 @@ footer {
     }
 
     .nav-links {
+        position: static;
+        transform: none;
         gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
@@ -242,15 +221,8 @@ footer {
         height: 85px;
     }
 
-    .video-info h3 {
-        font-size: 16px;
-    }
-
-    .video-info p {
-        font-size: 13px;
-    }
-
     .results-heading {
+        flex-wrap: wrap;
         gap: 10px;
     }
 }
